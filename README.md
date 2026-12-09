@@ -111,6 +111,12 @@ Private beta. [**storiedinc.com/storied-ai**](https://www.storiedinc.com/storied
 
 This one is published whole because it's the clearest demonstration of the method. Everything the library does to a company's language, this document does to one person's thinking: makes it explicit, makes it portable, and makes it installable in the systems now doing the work.
 
+## Read, Use, Become
+
+- **Read:** [The Narrative](https://thenarrative.storiedinc.com), Michael Margolis's newsletter on narrative, AI, and the language companies run on
+- **Use:** [Storied AI](https://www.storiedinc.com/storied-ai) runs Storied's narrative method inside Claude and ChatGPT. In private beta
+- **Become:** [Certified Narrative Architect](https://www.storiedinc.com/maven), the path from storyteller to Narrative Architect
+
 ## License
 
 [CC BY 4.0](LICENSE). Use it, adapt it, reword it until it sounds like you, install it wherever you keep your standards. Attribution is required by the license and takes one line.
@@ -119,4 +125,4 @@ This one is published whole because it's the clearest demonstration of the metho
 
 *Michael Margolis · [Storied](https://storiedinc.com)*
 
-CEO User Manual v1.0 © 2026 Get Storied, Inc. Storied® and Narrative Intelligence® are registered marks and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+CEO User Manual v1.1 © 2026 Get Storied, Inc. Storied® and Narrative Intelligence® are registered marks and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
