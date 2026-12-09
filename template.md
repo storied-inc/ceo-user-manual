@@ -124,4 +124,6 @@ A manual that lives in a folder does nothing. Two destinations, and both matter:
 
 ---
 
+**Sharing this?** Keep this line with it: Adapted from CEO User Manual by Michael Margolis, Storied. CC BY 4.0. github.com/storied-inc/ceo-user-manual
+
 *[Storied](https://storiedinc.com)*

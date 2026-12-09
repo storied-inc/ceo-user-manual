@@ -125,6 +125,7 @@ And it doesn't survive contact with a leader who won't be corrected. The recogni
 
 | Version | Date | What changed |
 |---|---|---|
+| v1.1 | December 2026 | Read, Use, Become in the README, and a credit line in the field guide and the template to keep when you share them |
 | v1.0 | September 2026 | Initial publication. The two layers, the behavioral-definition rule, the evidence question, the four failure modes, the team handoff sequence |
 
 ---
@@ -143,4 +144,6 @@ I published this one because it's the clearest place to see the method work. It 
 
 ---
 
-CEO User Manual v1.0 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® and Narrative Intelligence® are registered marks and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+**Sharing this?** Keep this line with it: Adapted from CEO User Manual by Michael Margolis, Storied. CC BY 4.0. github.com/storied-inc/ceo-user-manual
+
+CEO User Manual v1.1 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® and Narrative Intelligence® are registered marks and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
